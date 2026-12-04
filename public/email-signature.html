@@ -11,7 +11,16 @@
         .signature-avatar-link { display:inline-block !important; }
         .signature-avatar-img { margin:0 auto !important; }
         .signature-content-cell { display:block !important; width:auto !important; border-left:0 !important; border-top:2px solid #7c3aed !important; padding:10px 8px !important; text-align:center !important; }
-        .signature-details { text-align:center !important; }
+        .signature-details { display:flex !important; flex-wrap:wrap !important; justify-content:center !important; column-gap:8px !important; text-align:center !important; font-size:13px !important; line-height:1.75 !important; }
+        .signature-details > span { margin:0 !important; }
+        .signature-details > a { order:5; margin:0 !important; }
+        .signature-phone { order:1; }
+        .signature-city { order:2; }
+        .signature-email { order:3; }
+        .signature-web { order:4; }
+        .signature-details strong { display:none !important; }
+        .desktop-web { display:none !important; }
+        .mobile-web { display:inline !important; }
       }
     </style>
   </head>
@@ -30,10 +39,10 @@
           </div>
           <div style="padding-top:2px;font-size:12px;line-height:1.4;color:#4b5563;">Building fast, scalable web products.</div>
           <div class="signature-details" style="padding-top:5px;font-size:11px;line-height:1.8;color:#172033;overflow-wrap:anywhere;">
-            <span style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">MOBILE</strong>&nbsp;<a href="tel:+917268854610" style="color:#172033;text-decoration:none;">+91 72688 54610</a> | <a href="https://wa.me/917268854610" style="color:#7c3aed;text-decoration:none;">WhatsApp</a></span>
-            <span style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">EMAIL</strong>&nbsp;<a href="mailto:tabishjaved2030@gmail.com" style="color:#172033;text-decoration:none;word-break:break-word;">tabishjaved2030@gmail.com</a></span>
-            <span style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">WEB</strong>&nbsp;<a href="https://my-portfolio-uipf.vercel.app/" style="color:#172033;text-decoration:none;">my-portfolio-uipf.vercel.app</a></span>
-            <span style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">CITY</strong>&nbsp;Noida, India</span>
+            <span class="signature-phone" style="display:inline-block;margin-right:12px;"><a href="tel:+917268854610" aria-label="Call +91 72688 54610" title="Call" style="color:#7c3aed;text-decoration:none;font-size:16px;vertical-align:-1px;">&#9742;</a>&nbsp;<a href="tel:+917268854610" style="color:#172033;text-decoration:none;">+91 72688 54610</a>&nbsp;<a href="https://wa.me/917268854610" aria-label="WhatsApp Tabish" title="WhatsApp" style="display:inline-block;width:18px;height:18px;line-height:18px;border-radius:50%;background:#25D366;color:#ffffff;text-align:center;text-decoration:none;font-size:12px;vertical-align:-2px;">&#9742;</a></span>
+            <span class="signature-email" style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">EMAIL</strong>&nbsp;<a href="mailto:tabishjaved2030@gmail.com" style="color:#172033;text-decoration:none;word-break:break-word;">tabishjaved2030@gmail.com</a></span>
+            <span class="signature-web" style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">WEB</strong>&nbsp;<a href="https://my-portfolio-uipf.vercel.app/" style="color:#172033;text-decoration:none;"><span class="desktop-web">my-portfolio-uipf.vercel.app</span><span class="mobile-web" style="display:none;">Portfolio</span></a></span>
+            <span class="signature-city" style="display:inline-block;margin-right:12px;"><strong style="color:#7c3aed;">CITY</strong>&nbsp;Noida, India</span>
             <a href="https://www.linkedin.com/in/tabish-javed/" style="display:inline-block;margin-right:6px;padding:1px 8px;border:1px solid #c4b5fd;border-radius:14px;background:#f5f3ff;color:#5b21b6;text-decoration:none;font-weight:700;">LinkedIn</a>
             <a href="https://github.com/tabish-27" style="display:inline-block;margin-right:6px;padding:1px 8px;border:1px solid #c4b5fd;border-radius:14px;background:#f5f3ff;color:#5b21b6;text-decoration:none;font-weight:700;">GitHub</a>
             <a href="https://leetcode.com/u/Tabish_javed/" style="display:inline-block;padding:1px 8px;border:1px solid #c4b5fd;border-radius:14px;background:#f5f3ff;color:#5b21b6;text-decoration:none;font-weight:700;">LeetCode</a>
