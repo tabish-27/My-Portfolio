@@ -3,25 +3,25 @@ import { FaCode, FaServer, FaDatabase, FaTools, FaLaptopCode, FaCloud } from "re
 
 const skillCategories = [
   {
-    title: "Programming",
+    title: "Programming & Mobile",
     icon: <FaCode className="text-xl" />,
-    skills: ["C++", "JavaScript (ES6+)", "TypeScript", "PHP", "SQL"],
+    skills: ["C++", "JavaScript (ES6+)", "TypeScript", "Kotlin (Android/iOS)", "PHP", "SQL"],
     color: "from-blue-500 to-blue-600",
   },
   {
-    title: "Frontend",
+    title: "Frontend & Motion",
     icon: <FaLaptopCode className="text-xl" />,
-    skills: ["React.js (Vite)", "Redux Toolkit", "Tailwind CSS", "Material-UI", "HTML5", "CSS3", "Next.js"],
+    skills: ["Next.js", "React.js (Vite)", "Three.js", "GSAP", "Redux Toolkit", "Tailwind CSS", "Material-UI", "HTML5", "CSS3"],
     color: "from-purple-500 to-purple-600",
   },
   {
-    title: "Backend",
+    title: "Backend & APIs",
     icon: <FaServer className="text-xl" />,
-    skills: ["Node.js (MERN)", "Express.js", "PHP (MVC)", "RESTful APIs", "Socket.io", "JWT", "Razorpay SDK", "PHPMailer", "Rate Limiting", "Postman"],
+    skills: ["Node.js (MERN)", "Express.js", "PHP (MVC)", "RESTful APIs", "Socket.io", "JWT Auth", "Razorpay SDK", "PHPMailer", "Rate Limiting"],
     color: "from-green-500 to-green-600",
   },
   {
-    title: "Databases",
+    title: "Databases & Caching",
     icon: <FaDatabase className="text-xl" />,
     skills: ["MongoDB (Mongoose)", "MySQL", "PostgreSQL", "Redis", "Firebase"],
     color: "from-yellow-500 to-yellow-600",
@@ -29,13 +29,13 @@ const skillCategories = [
   {
     title: "DevOps & Cloud",
     icon: <FaCloud className="text-xl" />,
-    skills: ["VPS Hosting (Ubuntu)", "AWS (S3/EC2)", "Nginx", "PM2", "CI/CD (GitHub Actions)", "Git & GitHub"],
+    skills: ["Docker", "AWS (S3/EC2)", "VPS Hosting (Ubuntu)", "Nginx", "PM2", "CI/CD Pipelines (GitHub Actions)", "Git & GitHub"],
     color: "from-orange-500 to-orange-600",
   },
   {
-    title: "Tools & Platforms",
+    title: "Tools & Integrations",
     icon: <FaTools className="text-xl" />,
-    skills: ["VS Code", "Vercel", "Netlify", "Figma", "Postman", "Firebase Console", "Edumarshal CRM"],
+    skills: ["VS Code", "Vercel", "Netlify", "Postman", "Figma", "Firebase Console", "Meritto & LeadSquared CRM"],
     color: "from-indigo-500 to-indigo-600",
   },
 ];

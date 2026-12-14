@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { FaReact, FaNodeJs, FaPhp, FaAws, FaHtml5, FaCss3Alt, FaSitemap } from "react-icons/fa";
-import { SiMongodb, SiLeetcode, SiJavascript, SiTypescript, SiRedis, SiCplusplus, SiTailwindcss, SiExpress } from "react-icons/si";
+import { FaReact, FaNodeJs, FaPhp, FaAws, FaHtml5, FaCss3Alt, FaSitemap, FaDocker } from "react-icons/fa";
+import { SiMongodb, SiLeetcode, SiJavascript, SiTypescript, SiRedis, SiCplusplus, SiTailwindcss, SiExpress, SiNextdotjs, SiKotlin, SiMysql } from "react-icons/si";
 import { FiGlobe } from "react-icons/fi";
 
 const About = () => {
@@ -10,13 +10,17 @@ const About = () => {
     { icon: <FaCss3Alt className="text-blue-400 text-xl" />, text: "CSS3" },
     { icon: <SiJavascript className="text-yellow-400 text-xl" />, text: "JavaScript" },
     { icon: <SiTypescript className="text-blue-500 text-xl" />, text: "TypeScript" },
+    { icon: <SiNextdotjs className="text-white text-xl" />, text: "Next.js" },
     { icon: <FaReact className="text-cyan-400 text-xl" />, text: "React" },
+    { icon: <SiKotlin className="text-purple-400 text-xl" />, text: "Kotlin" },
     { icon: <SiTailwindcss className="text-cyan-400 text-xl" />, text: "Tailwind CSS" },
     { icon: <SiExpress className="text-gray-300 text-xl" />, text: "Express.js" },
     { icon: <FaNodeJs className="text-green-400 text-xl" />, text: "Node.js" },
     { icon: <FaPhp className="text-indigo-400 text-xl" />, text: "PHP" },
     { icon: <SiMongodb className="text-green-500 text-xl" />, text: "MongoDB" },
+    { icon: <SiMysql className="text-blue-400 text-xl" />, text: "MySQL" },
     { icon: <SiRedis className="text-red-400 text-xl" />, text: "Redis" },
+    { icon: <FaDocker className="text-sky-400 text-xl" />, text: "Docker" },
     { icon: <FaAws className="text-orange-400 text-xl" />, text: "AWS" },
     { icon: <FaSitemap className="text-purple-400 text-xl" />, text: "System Design" },
     { icon: <SiLeetcode className="text-orange-400 text-xl" />, text: "LeetCode" },
@@ -24,7 +28,7 @@ const About = () => {
 
   const stats = [
     { value: "15+", label: "Production Domains" },
-    { value: "10k+", label: "Monthly Users" },
+    { value: "15k+", label: "Monthly Active Users" },
     { value: "300+", label: "LeetCode Solved" },
     { value: "0", label: "Security Breaches" },
   ];
@@ -59,7 +63,7 @@ const About = () => {
 
       <div className="container mx-auto px-6 sm:px-12 lg:px-24 relative z-10">
         <div className="flex flex-col lg:flex-row gap-16 items-start">
-          {/* Left Side — heading + badges */}
+          {/* Left Side - heading + badges */}
           <motion.div
             className="lg:w-2/5"
             initial={{ opacity: 0, x: -50 }}
@@ -98,7 +102,7 @@ const About = () => {
                   whileTap={{ scale: 0.95 }}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.07 }}
+                  transition={{ delay: index * 0.05 }}
                   viewport={{ once: true }}
                   className="flex items-center gap-2 px-3.5 py-2 bg-gray-800 rounded-xl shadow border border-gray-700 hover:border-indigo-500/50 transition-colors duration-200 cursor-default"
                 >
@@ -137,7 +141,7 @@ const About = () => {
             </div>
           </motion.div>
 
-          {/* Right Side — paragraphs */}
+          {/* Right Side - paragraphs */}
           <motion.div
             className="lg:w-3/5 space-y-6 text-gray-400"
             initial={{ opacity: 0, x: 50 }}
@@ -147,17 +151,15 @@ const About = () => {
           >
             <p className="text-lg leading-relaxed">
               <span className="text-2xl font-bold text-white">Hey there! 👋</span>{" "}
-              I'm <span className="text-indigo-400 font-semibold">Tabish Javed</span> — a full-stack developer
-              who doesn't just write code, but ships systems people actually use every day.
+              I'm <span className="text-indigo-400 font-semibold">Tabish Javed</span> - a Full-Stack Developer
+              with nearly 2 years of experience building and shipping production-ready web and mobile applications end-to-end.
             </p>
 
             <p className="text-base leading-relaxed">
-              As a{" "}
-              <span className="font-semibold text-indigo-400">Full Stack Web Developer at UK International (UKIBS India Pvt. Ltd.)</span>,
-              I architect production-grade solutions that serve{" "}
-              <span className="text-white font-semibold">10,000+ monthly users</span> — from React lead-gen
-              engines optimized for Google Ads, to MERN SAAS platforms and PHP e-commerce marketplaces with
-              payment gateway integrations.
+              Working as the sole developer as a{" "}
+              <span className="font-semibold text-indigo-400">Full Stack Developer at UK International (UKIBS India Pvt. Ltd.)</span>,
+              I architect and manage the company's entire technical ecosystem - from cross-platform web, Android, and iOS apps serving{" "}
+              <span className="text-white font-semibold">5,000+ active users</span>, to enterprise ERP systems, e-commerce platforms, and real-time internal tools.
             </p>
 
             {/* Production work highlight card */}
@@ -175,11 +177,11 @@ const About = () => {
                   <h4 className="text-white font-bold mb-2">What I've shipped in production</h4>
                   <ul className="space-y-1.5 text-sm">
                     {[
-                      "15+ live domains including branch sub-domains for 5 city locations",
-                      "MyHireShield — MERN SAAS with RBAC, 500+ users, deployed on Ubuntu VPS + Nginx",
-                      "EdTech e-commerce with Razorpay, WhatsApp API, 100+ monthly transactions",
-                      "Firebase-powered GMB review portals for each branch location",
-                      "Secure admin portals with JWT auth for internal resources and feedback management",
+                      "BeautyWellnessJobs - Cross-platform job portal (Web, Android & iOS) built with Next.js & Kotlin serving 5,000+ users",
+                      "Maverick App - Real-time daily task tracking and reporting platform for MarTech, MarCom & Production teams",
+                      "Enterprise ERP & IzaBeauty - Large-scale MERN ERP system and full-fledged web/mobile e-commerce platform",
+                      "MyHireShield & UK Beauty School - SaaS HR verification platform and student portfolio portal for 1,000+ students",
+                      "EdTech Marketplace & AI GMB System - Razorpay-integrated course store, AI review monitoring, and automated CI/CD across 15+ domains",
                     ].map((item, i) => (
                       <li key={i} className="flex items-start gap-2 text-gray-400">
                         <span className="text-indigo-400 mt-1 flex-shrink-0">▹</span>
@@ -192,19 +194,19 @@ const About = () => {
             </motion.div>
 
             <p className="text-base leading-relaxed">
-              Beyond work, I sharpen my problem-solving skills — I've solved{" "}
+              Beyond work, I sharpen my problem-solving skills - I've solved{" "}
               <span className="text-white font-semibold">300+ problems on LeetCode</span> and completed
-              an intensive 5-month DSA course from CodeHelp. I'm a{" "}
+              an intensive 5-month DSA course from CodeHelp. I'm also a{" "}
               <span className="text-white font-semibold">State-level Kabaddi Champion (U-19)</span>, which
               taught me the discipline and teamwork I apply to engineering every day.
             </p>
 
             <p className="text-base leading-relaxed">
               My core stack spans{" "}
-              <span className="text-white font-medium">React, Node.js, Express, MongoDB, PHP</span>,
-              with production experience on{" "}
-              <span className="text-white font-medium">AWS (S3/EC2), VPS hosting (Ubuntu + Nginx + PM2)</span>,
-              and CI/CD via GitHub Actions.
+              <span className="text-white font-medium">MERN (React, Node.js, Express, MongoDB), Next.js, Kotlin, and PHP</span>,
+              with hands-on experience in{" "}
+              <span className="text-white font-medium">Docker, Redis, AWS (S3/EC2), VPS hosting (Ubuntu + Nginx + PM2)</span>,
+              and automated CI/CD pipelines.
             </p>
           </motion.div>
         </div>
